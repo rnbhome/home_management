@@ -224,11 +224,11 @@
       "id": 35,
       "room": "Bedroom",
       "task": "Tidy bed",
-      "due_date": "2026-11-29",
+      "due_date": "2026-12-13",
       "done": true,
       "freq": "1w",
       "note": "",
-      "last_completed": "2026-11-22"
+      "last_completed": "2026-12-06"
     },
     {
       "id": 18,
