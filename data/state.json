@@ -24,11 +24,11 @@
       "id": 3,
       "room": "Kitchen",
       "task": "Clean oven",
-      "due_date": "2026-11-28",
+      "due_date": "2027-03-06",
       "done": true,
       "freq": "3m",
       "note": "",
-      "last_completed": "2026-08-30"
+      "last_completed": "2026-12-06"
     },
     {
       "id": 4,
