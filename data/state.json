@@ -74,11 +74,11 @@
       "id": 8,
       "room": "Kitchen",
       "task": "Clean trash can",
-      "due_date": "2026-12-02",
+      "due_date": "2027-01-05",
       "done": true,
       "freq": "1m",
       "note": "",
-      "last_completed": "2026-11-02"
+      "last_completed": "2026-12-06"
     },
     {
       "id": 9,
