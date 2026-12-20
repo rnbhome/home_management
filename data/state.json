@@ -194,11 +194,11 @@
       "id": 15,
       "room": "Living Room",
       "task": "Clean robo vacuum",
-      "due_date": "2026-11-29",
+      "due_date": "2026-12-27",
       "done": true,
       "freq": "1w",
       "note": "",
-      "last_completed": "2026-11-22"
+      "last_completed": "2026-12-20"
     },
     {
       "id": 16,
