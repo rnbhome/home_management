@@ -144,11 +144,11 @@
       "id": 34,
       "room": "Laundry",
       "task": "Fill another load of laundry",
-      "due_date": "2026-12-27",
+      "due_date": "2027-01-03",
       "done": true,
       "freq": "1w",
       "note": "",
-      "last_completed": "2026-12-20"
+      "last_completed": "2026-12-27"
     },
     {
       "id": 11,
